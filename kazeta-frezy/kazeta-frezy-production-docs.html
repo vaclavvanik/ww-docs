@@ -42,6 +42,10 @@ p { margin: 0 0 1.5mm 0; }
 code { font-family: 'Ubuntu Sans Mono', monospace; font-size: 8.8pt; }
 h2 { font-size: 13pt; font-weight: 700; color: #8a5a2b; margin: 0 0 3mm 0; padding-bottom: 1mm;
      border-bottom: 0.4pt solid #ccc; break-after: avoid; }
+/* nadpis nesmí zůstat na konci stránky sám: drží se toho, co následuje */
+h3, h4 { break-after: avoid; break-inside: avoid; }
+h2, h3, h4 { break-inside: avoid; }
+h3 + ol > li:first-child, h3 + p, h4 + ol > li:first-child, h4 + p, h2 + p, p + ol > li:first-child { break-before: avoid; }
 section + section { margin-top: 5mm; }
 .kusovnik p { font-size: 8.8pt; color: #444; }
 table { width: 100%; border-collapse: collapse; margin: 0 0 3mm 0; font-size: 8.5pt; text-align: left; }
@@ -93,7 +97,7 @@ td:nth-child(4), td:nth-child(5) { white-space: nowrap; }
 <nav class="domu"><a href="https://vaclavvanik.github.io/ww-docs/">← Všechny projekty</a></nav>
 <div class="znacka"><a class="jmeno" href="https://vaclavvanik.github.io/ww-docs/">Václav Vaník <b>WoodWorking</b></a><div class="druh">Výrobní dokumentace</div></div>
 <h1>Kazeta pro drážkovací frézy</h1><div class="podtitul">Kusovník, výrobní postup a výkresy</div>
-<div class="meta"><div><span>Projekt</span>kazeta-frezy</div><div><span>Vygenerováno</span>2026-12-18</div><div><span>Verze</span>c820041</div><div><span>Výkresy</span>4 listy A3 na konci</div></div>
+<div class="meta"><div><span>Projekt</span>kazeta-frezy</div><div><span>Vygenerováno</span>2026-12-19</div><div><span>Verze</span>dc5905f</div><div><span>Výkresy</span>4 listy A3 na konci</div></div>
 </header>
 <main><section class="popis"><h2>Popis</h2><p>Dřevěná kazeta pro sadu stavitelných drážkovacích fréz Felder WM
 <span class="nl">500-03</span>-021 (k okružní pile Hammer K2S) a jejich příslušenství. Stojí v
